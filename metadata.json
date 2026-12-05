@@ -1,0 +1,6 @@
+{
+  "name": "Kalamola VPN",
+  "description": "AmneziaWG VPN with SCO DPI obfuscation for Muzaffarabad, Azad Kashmir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
